@@ -3,7 +3,7 @@
 A Python-based computational tool for investigating interacting quantum spin systems, magnetic anisotropy and exchange interactions through numerical diagonalization of Heisenberg spin Hamiltonians.
 
 <p align="center">
-  <img src="energies.png" width="700" alt="Calculated energy spectrum">
+  <img src="energies(1).png" width="700" alt="Calculated energy spectrum">
 </p>
 
 ## Overview
@@ -94,7 +94,7 @@ $$
 The calculated energy levels illustrate how the quantum states evolve with exchange coupling or interspin distance.
 
 <p align="center">
-  <img src="energies.png" width="700" alt="Energy levels of an interacting quantum spin system">
+  <img src="energies(1).png" width="700" alt="Energy levels of an interacting quantum spin system">
 </p>
 
 ### Eigenstate components
@@ -102,7 +102,7 @@ The calculated energy levels illustrate how the quantum states evolve with excha
 The eigenstate visualization shows the coefficients of the quantum states in the product-spin basis.
 
 <p align="center">
-  <img src="eigenvectors.png" width="700" alt="Quantum eigenstate coefficient matrix">
+  <img src="eigenvectors(1).png" width="700" alt="Quantum eigenstate coefficient matrix">
 </p>
 
 ## Installation
