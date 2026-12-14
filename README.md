@@ -55,7 +55,7 @@ $$
 ### Heisenberg exchange interaction
 
 $$
-H_J = \sum_{i<j} J_{ij}\mathbf{S}_i\cdot\mathbf{S}_j
+H_J = \sum_{i \lt j} J_{ij}\mathbf{S}_i \cdot \mathbf{S}_j
 $$
 
 Within this sign convention:
